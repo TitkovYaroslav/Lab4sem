@@ -1,8 +1,10 @@
-all:
-	-@quarto render
+# Очистка
+make clean
 
-clean:
-	-rm -rf _output
+# Полная очистка (удаляет и _output, и .quarto)
+make cleanall
 
-cleanall: clean
-	-rm -rf .quarto
+# Сборка проекта
+make all
+# или просто
+make
