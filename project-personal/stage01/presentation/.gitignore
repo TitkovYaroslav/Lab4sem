@@ -2,3 +2,4 @@
 /_output/
 
 **/*.quarto_ipynb
+\n# Исключение для _output\n!/_output/\n!/_output/**/*
