@@ -133,7 +133,7 @@ variables:
 
 ##
 
-![2.10](image/10.png){#fig-010 width=70%}
+![3.10](image/10.png){#fig-010 width=70%}
 
 ##
 
